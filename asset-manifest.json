@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/phonebookhm-redux-persist/static/css/main.72220bfc.css",
+    "main.js": "/phonebookhm-redux-persist/static/js/main.cb4c0787.js",
+    "index.html": "/phonebookhm-redux-persist/index.html",
+    "main.72220bfc.css.map": "/phonebookhm-redux-persist/static/css/main.72220bfc.css.map",
+    "main.cb4c0787.js.map": "/phonebookhm-redux-persist/static/js/main.cb4c0787.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.72220bfc.css",
+    "static/js/main.cb4c0787.js"
+  ]
+}
